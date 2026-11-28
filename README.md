@@ -2,6 +2,27 @@
 
 Run your Prom.ua shop from Claude: new orders and their statuses, waybill numbers and fiscal receipts, products, prices, stock and discounts, imports and translations, clients, inbox messages and buyer chats. You approve every change.
 
+Also searched as: Prom.ua, Пром, Пром юа, Prom UA marketplace, кабінет продавця Prom.
+
+## Who it is for
+For Ukrainian sellers who run a shop on the Prom.ua marketplace and want orders, products and buyer messages handled from one chat.
+
+## What you can ask
+Ask in English, Ukrainian or Russian; the assistant answers in your language.
+
+- "Show new Prom.ua orders from today and accept them."  
+  «Покажи нові замовлення Prom за сьогодні й прийми їх.»
+- "Set the price to 350 UAH and stock to 6 for the white 300 ml mug."  
+  «Постав ціну 350 грн і залишок 6 для білої чашки 300 мл.»
+- "Create three new products in the Ceramics group from these descriptions."  
+  «Створи три нові товари в групі «Кераміка» з цих описів.»
+- "Move all vases to the Home decor group."  
+  «Перенеси всі вази в групу «Декор для дому».»
+- "Draft replies to unread buyer messages; I will approve each one."  
+  «Підготуй відповіді на непрочитані повідомлення покупців, я погоджу кожну.»
+- "Ship order 70011 with Nova Poshta and save the TTN in the order."  
+  «Відправ замовлення 70011 Новою Поштою і запиши ТТН у замовлення.»
+
 ## Install
 In Claude Code:
 
