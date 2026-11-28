@@ -1,0 +1,17 @@
+{
+  "name": "makebox-prom",
+  "description": "MakeBox for Prom.ua: Claude plugin and connector for Ukrainian online sellers. Not affiliated with Prom.ua.",
+  "owner": {
+    "name": "MakeBox AI",
+    "email": "sales@makebox.ai",
+    "url": "https://ua.makebox.ai"
+  },
+  "plugins": [
+    {
+      "name": "makebox-prom",
+      "source": "./",
+      "description": "Prom.ua seller assistant for Claude: process marketplace orders and statuses, add Nova Poshta, Ukrposhta or Meest waybill numbers (ТТН) to orders, attach fiscal receipts, edit prices, stock, discounts and product texts in bulk, import products from a file link, write Ukrainian and Russian translations, manage groups, clients, inbox messages and buyer chats. Uses your own Prom.ua API token; you approve every change.",
+      "version": "0.1.0"
+    }
+  ]
+}

@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" role="img" aria-label="MakeBox for Prom">
+  <title>MakeBox for Prom</title>
+  <!-- MakeBox family: dark hexagon, a white shopping bag, an orange price tag. No marks of the service. -->
+  <path d="M200 26 L352 112 V288 L200 374 L48 288 V112 Z" fill="#262626" stroke="#262626" stroke-width="28" stroke-linejoin="round"/>
+  <path fill="none" stroke="#ffffff" stroke-width="20" stroke-linecap="round" d="M162 152 V132 A38 38 0 0 1 238 132 V152"/>
+  <path fill="#ffffff" d="M118 152 H282 L296 300 H104 Z"/>
+  <path fill="#f07a2c" d="M206 196 H268 L292 222 L268 248 H206 Z"/>
+  <circle cx="222" cy="222" r="8" fill="#ffffff"/>
+</svg>

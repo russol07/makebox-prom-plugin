@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "makebox-prom": {
+      "type": "http",
+      "url": "https://ua.makebox.ai/mcp/prom"
+    }
+  }
+}
